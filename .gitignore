@@ -1,0 +1,5 @@
+/build/
+/build-debug/
+/build-gcc/
+/build-fuzz/
+/fuzz/out/
